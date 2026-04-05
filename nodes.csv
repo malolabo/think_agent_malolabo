@@ -1,0 +1,114 @@
+id,type,label
+p1,Personne,Alice Martin
+p2,Personne,Bob Dupont
+p3,Personne,Clara Lefèvre
+p4,Personne,David Moreau
+p5,Personne,Emma Petit
+p6,Personne,François Garnier
+p7,Personne,Gabrielle Roux
+p8,Personne,Hugo Lambert
+p9,Personne,Isabelle Caron
+p10,Personne,Julien Fabre
+p11,Personne,Karine Simon
+p12,Personne,Lucas Bernard
+p13,Personne,Mélanie Durand
+p14,Personne,Nicolas Leroy
+p15,Personne,Olivia Roche
+p16,Personne,Pierre Garnier
+p17,Personne,Quentin Vasseur
+p18,Personne,Romain Lefebvre
+p19,Personne,Sophie Dubois
+p20,Personne,Théo Petit
+p21,Personne,Ursula Morel
+p22,Personne,Victor Colin
+p23,Personne,Wendy Fontaine
+p24,Personne,Xavier Marchand
+p25,Personne,Yasmine Benali
+p26,Personne,Zacharie Thomas
+p27,Personne,Anaïs Robert
+p28,Personne,Benoît Carrière
+p29,Personne,Camille Richard
+p30,Personne,Damien Pelletier
+c1,Compétence,Python
+c2,Compétence,Java
+c3,Compétence,C#
+c4,Compétence,SQL
+c5,Compétence,React
+c6,Compétence,Angular
+c7,Compétence,Node.js
+c8,Compétence,Docker
+c9,Compétence,Kubernetes
+c10,Compétence,AWS
+c11,Compétence,Azure
+c12,Compétence,Agile Scrum
+c13,Compétence,Kanban
+c14,Compétence,UX Design
+c15,Compétence,UI Design
+c16,Compétence,Data Visualization
+c17,Compétence,Machine Learning
+c18,Compétence,ETL
+c19,Compétence,QA Testing
+c20,Compétence,Security Audits
+c21,Compétence,Mobile App Development
+c22,Compétence,Technical Writing
+c23,Compétence,Content Strategy
+c24,Compétence,Cloud Architecture
+c25,Compétence,Database Administration
+pr1,Projet,Projet Phoenix
+pr2,Projet,Projet Orion
+pr3,Projet,Projet Atlas
+pr4,Projet,Projet Titan
+pr5,Projet,Projet Nova
+pr6,Projet,Projet Eclipse
+pr7,Projet,Projet Horizon
+pr8,Projet,Projet Quantum
+d1,Document,Guide Scrum 2025.pdf
+d2,Document,Manuel Python interne.docx
+d3,Document,Design UI Projet Phoenix.pptx
+d4,Document,Spécifications Projet Orion.xlsx
+d5,Document,Architecture Cloud.pdf
+d6,Document,Data ETL Process.docx
+d7,Document,Test Plan Projet Titan.xlsx
+d8,Document,Machine Learning Guide.pdf
+d9,Document,Angular Components.docx
+d10,Document,React Components.docx
+d11,Document,Kubernetes Setup.pdf
+d12,Document,Docker Guide.pdf
+d13,Document,Security Audit 2025.docx
+d14,Document,Database Schema.pdf
+d15,Document,Mobile App Design.pptx
+d16,Document,Content Strategy Notes.docx
+d17,Document,Technical Writing Guidelines.pdf
+d18,Document,UX Research Projet Nova.pdf
+d19,Document,QA Checklist.docx
+d20,Document,Azure Deployment Guide.pdf
+d21,Document,AWS Services Overview.pdf
+d22,Document,Node.js API Reference.docx
+d23,Document,ETL Pipeline Example.xlsx
+d24,Document,Data Visualization Report.pdf
+d25,Document,Project Horizon Plan.docx
+d26,Document,Project Eclipse Timeline.xlsx
+d27,Document,Machine Learning Model Specs.docx
+d28,Document,Database Backup Plan.pdf
+d29,Document,Python Best Practices.pdf
+d30,Document,Java Coding Standards.docx
+d31,Document,C# Patterns.pdf
+d32,Document,UX Wireframes.pdf
+d33,Document,UI Components Library.docx
+d34,Document,KPI Dashboard.xlsx
+d35,Document,Kanban Board Setup.pdf
+d36,Document,Agile Retrospective Notes.docx
+d37,Document,Security Guidelines.pdf
+d38,Document,Cloud Architecture Diagram.pdf
+d39,Document,Mobile App QA.xlsx
+d40,Document,Content Calendar.docx
+d41,Document,Technical Specs Projet Quantum.pdf
+d42,Document,ETL Best Practices.docx
+d43,Document,Data Analysis Report.pdf
+d44,Document,Project Atlas Budget.xlsx
+d45,Document,Projet Titan Roadmap.pptx
+d46,Document,Project Nova Documentation.docx
+d47,Document,React Hooks Guide.pdf
+d48,Document,Angular Services Guide.docx
+d49,Document,Kubernetes Cluster Setup.pdf
+d50,Document,Docker Compose Examples.docx
